@@ -3,7 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=lakshyasharma1196&label=Profile%20views&color=0e75b6&style=flat" alt="lakshyasharma1196" /> </p>
 
-[<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=lakshyasharma1196" alt="lakshyasharma1196" /></a> </p>](url)
 
 <p align="left"> <a href="https://twitter.com/sharma1196" target="blank"><img src="https://img.shields.io/twitter/follow/sharma1196?logo=twitter&style=for-the-badge" alt="sharma1196" /></a> </p>
 
